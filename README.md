@@ -1,5 +1,5 @@
 # Mapping vegetation change after the Montecito debris flows
 
-This project examines how the January 2018 debris flows changed vegetation and land cover in Carpinteria Salt Marsh. I combined Sentinel-2 imagery and LiDAR-derived elevation in a random forest classifier to compare conditions before and after the disturbance. The analysis showed that recovery in total vegetated area could conceal changes in the composition of the marsh plant community. 
+This repository contains analysis code and mapped outputs from my UCSB master’s research on vegetation change in Carpinteria Salt Marsh after the 2018 Montecito debris flows. I combined Sentinel-2 imagery, LiDAR-derived terrain, and random-forest classification to compare land cover across four dates. The results distinguish recovery in total vegetation cover from changes in plant communities. Start with cross validation data.Rmd, then explore the classified maps and change statistics.
 
-This repository contains the analysis code and associated outputs. The accompanying publication describes the scientific methods and findings. 
+2022 paper: 10.3390/rs14122819
